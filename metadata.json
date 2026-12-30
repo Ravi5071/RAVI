@@ -1,0 +1,7 @@
+{
+  "name": "FM Nexus",
+  "description": "Comprehensive Facility Management and Maintenance Operations platform for MEP, Fire Safety, and Housekeeping.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
